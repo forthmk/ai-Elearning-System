@@ -1,0 +1,41 @@
+
+node_modules/
+
+# ==========================================
+# Environment Variables
+# ==========================================
+
+# NEVER push .env to GitHub
+# It contains your passwords, API keys, and secrets
+
+.env
+.env.local
+.env.production
+
+# ==========================================
+# Logs
+# =========================================
+
+logs/
+*.log
+npm-debug.log*
+
+# ==========================================
+# OS Generated Files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# VS Code
+# ==========================================
+.vscode/
+
+# ==========================================
+# Build outputs (when we add Next.js later)
+# ==========================================
+.next/
+out/
+build/
+dist/
